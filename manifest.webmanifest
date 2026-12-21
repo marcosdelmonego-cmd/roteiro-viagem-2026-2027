@@ -1,0 +1,1 @@
+{"name": "Roteiro de viagem", "short_name": "Viagem", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#FFFFFF", "theme_color": "#5B1026", "icons": [{"src": "icone.png", "sizes": "512x512", "type": "image/png"}]}
